@@ -35,7 +35,15 @@ Hoặc chạy từ shell (PowerShell, Terminal...):
 claude plugin install duconmang-theme --marketplace duconmang-io/ClaudeCode-theme
 ```
 
-Trong ứng dụng Claude desktop, nơi `/plugin` không chạy được: bấm **+** cạnh ô nhập tin nhắn, chọn **Plugins**, rồi **Add marketplace** và nhập `duconmang-io/ClaudeCode-theme`. Sau đó bấm **Add plugin** để thêm `duconmang-theme`.
+Chỉ dùng ứng dụng Claude desktop, không có terminal? Mở một phiên trong tab **Code**, rồi dán tin nhắn này cho Claude:
+
+```
+Cài theme Claude Code cho mình: chạy lệnh
+claude plugin install duconmang-theme --marketplace duconmang-io/ClaudeCode-theme
+Nếu không tìm thấy lệnh claude, dùng file chạy ở đường dẫn trong biến môi trường CLAUDE_CODE_EXECPATH thay cho claude.
+```
+
+Claude sẽ chạy lệnh cài giúp bạn. Bạn chỉ cần bấm cho phép khi được hỏi.
 
 ### Cách 2: Tải về thủ công
 
@@ -96,6 +104,6 @@ At the prompt of a terminal session:
 /plugin install duconmang-theme --marketplace duconmang-io/ClaudeCode-theme
 ```
 
-Answer `y` to add the marketplace, then press Enter for the user scope. From a shell: `claude plugin install duconmang-theme --marketplace duconmang-io/ClaudeCode-theme`. In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `duconmang-io/ClaudeCode-theme`, then **Add plugin**. Restart the app or start a new session afterwards.
+Answer `y` to add the marketplace, then press Enter for the user scope. From a shell: `claude plugin install duconmang-theme --marketplace duconmang-io/ClaudeCode-theme`. Desktop app only? Open a session in the **Code** tab and ask Claude to run that command (the bundled CLI's path is in the `CLAUDE_CODE_EXECPATH` environment variable). Restart the app or start a new session afterwards.
 
 Made by **duconmang**, https://duconmang.io.vn

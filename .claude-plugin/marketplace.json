@@ -1,0 +1,6 @@
+{
+  "name": "duconmang",
+  "description": "Theme duconmang cho Claude Code: giấy kẻ caro, tín hiệu màu chạy trên nền.",
+  "owner": { "name": "duconmang" },
+  "plugins": [{ "name": "duconmang-theme", "source": "./" }]
+}
